@@ -1,0 +1,24 @@
+{
+  "universities": [
+    {
+      "id": "sunshine",
+      "name": "Sunshine University",
+      "fees": {
+        "B.Tech CSE": "₹1.2L - ₹2.4L / year",
+        "MBA": "₹1.8L - ₹3.5L / year",
+        "BBA": "₹90K - ₹1.5L / year",
+        "BCA": "₹80K - ₹1.2L / year"
+      }
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon Global University",
+      "fees": {
+        "AI & Data Science": "₹1.6L - ₹2.2L / year",
+        "Cybersecurity": "₹1.4L - ₹2.0L / year",
+        "Data Analytics (PG)": "₹2.4L - ₹3.8L total",
+        "B.Des (UX/Product)": "₹1.8L - ₹2.6L / year"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "status": "success",
+  "university": "Sunshine University",
+  "location": "India",
+  "courses": ["B.Tech", "MBA", "BBA", "BCA"],
+  "year": 2025
+}

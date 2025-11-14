@@ -1,0 +1,124 @@
+:root{
+  --hz:#6A1B9A;
+  --hz-dark:#4A0E6E;
+  --accent:#F2B5FF;
+  --bg:#FAF2FF;
+}
+
+/* BASE */
+body{font-family:Inter,system-ui,Arial;background:var(--bg);color:#111;margin:0;}
+.bg-hz{background:var(--hz) !important;}
+.text-hz{color:var(--hz);font-weight:700;}
+
+/* HERO */
+.hero-section{
+  height:72vh;
+  background-image:
+    linear-gradient(90deg, rgba(106,27,154,0.8), rgba(74,14,110,0.6)),
+    url('https://images.unsplash.com/photo-1588072432836-e10032774350');
+  background-size:cover;
+  background-position:center;
+  margin-top:56px;
+  position:relative;
+}
+.hero-section .overlay{
+  position:absolute; inset:0;
+  background:rgba(0,0,0,0.2);
+}
+.hero-content{position:relative; z-index:2;}
+.hero-title{font-size:40px;}
+.hero-subtitle{font-size:18px;}
+
+/* PROGRAMS GRADIENT BLOCK */
+.gradient-block{
+  background:linear-gradient(90deg,#6A1B9A,#9B59FF);
+  color:white;
+}
+.ai-section-title{
+  color:#FFE8FF;
+  font-size:32px;
+  font-weight:700;
+}
+.ai-section-text{
+  color:#F7DFFF;
+  font-size:17px;
+  margin-bottom:20px;
+}
+.btn-ai-apply{
+  background:#4A0E6E;
+  color:white;
+  border:2px solid white;
+  padding:10px 22px;
+  border-radius:8px;
+  font-weight:600;
+  transition:0.3s;
+}
+.btn-ai-apply:hover{
+  background:#6A1B9A;
+}
+
+/* PROGRAM CARDS */
+.program-card{
+  background:white;
+  border:1px solid #eeddf9;
+  border-radius:12px;
+  transition:.3s;
+}
+.program-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+.btn-card-apply{
+  background:var(--hz);
+  color:white;
+  display:inline-block;
+  padding:8px 18px;
+  border-radius:8px;
+  margin-top:8px;
+}
+
+/* FORM */
+.admission-form .form-control,
+.admission-form .form-select{
+  border:1.5px solid #e8d2f7;
+  padding:12px;
+  border-radius:10px;
+}
+.btn-hz{
+  background:var(--hz);
+  color:white;
+  padding:12px;
+  font-size:16px;
+  border-radius:8px;
+}
+.btn-hz:hover{
+  background:var(--hz-dark);
+}
+
+/* MODAL */
+.modal-custom{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.modal-card{
+  background:white;
+  width:100%;
+  max-width:420px;
+  border-radius:12px;
+  padding:25px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+.close-btn{
+  position:absolute;
+  right:12px;
+  top:6px;
+  background:none;
+  border:none;
+  font-size:26px;
+  color:#444;
+}
